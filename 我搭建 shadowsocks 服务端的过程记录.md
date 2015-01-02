@@ -26,7 +26,7 @@
         * 然后点击Install new OS，重装系统，这里以debian-6.0-x86为例，选中，点击reload，开始重装，很快就会重装好。
     - 获取VPS远程登录信息
         * 这里需要记录vps的ip地址和SSH端口以及系统密码方便我们后面使用Putty远程管理vps。ip地址及SSH端口在Main Control里可以找到。系统密码可以在管理后台中点击Root Password Modification，系统会生成一串密码，记录下该密码。
-        * 远程修改Linux系统VPS服务器Root用户密码。先使用初始密码登录VPS，windows系统可以使用Putty工具，登录成功后，在命令行输入“passwd root”后按回车键，命令行为提示你输入新密码，输入两次后回车即可更改密码。
+        * 远程修改Linux系统VPS服务器Root用户密码。先使用初始密码登录VPS，windows系统可以使用Putty工具，登录成功后，在命令行输入“passwd root”后按回车键，命令行会提示你输入新密码，输入两次后回车即可更改密码。
     - 可以点击 [这里][4] 浏览图文教程
 
 + 搭建 shadowsocks 服务端
@@ -34,20 +34,20 @@
     - 如果PC使用windows系统，请先下载好 [Putty][5] 工具，使用方法比较简单，请自行在网上搜索。
     - 登入VPS命令行后，输入用户名：root，再输入密码后就能够看到 root@** #，这里就可以开始输入命令了。与 Windows 不同，在这里输入密码时不会有任何显示，输入完成直接回车即可。
     - 依次执行以下两条命令即可：
-            wget http://tennfyfile.qiniudn.com/debian_shadowsocks_tennfy.sh
-            bash debian_shadowsocks_tennfy.sh
+        * wget http://tennfyfile.qiniudn.com/debian_shadowsocks_tennfy.sh
+        * bash debian_shadowsocks_tennfy.sh
     - 安装过程中会提示：
-            input server_port(default is 8989, low number is suggested):
-            # 这里设置的是服务器端口，建议小于1000,，直接输入数字并回车即可。
+        * input server_port(default is 8989, low number is suggested):
+        * # 这里设置的是服务器端口，建议小于1000,，直接输入数字并回车即可。
     - 紧接着需要设置密码：
-            input password:
+        * input password:
     - 输入后回车即可，这里会明文显示。执行完成后，终端窗口会显示以下信息：
-            Congratulations, shadowsocks-libev install completed!
-            Your Server IP: xxx.xxx.xxx.xxx
-            Your Server Port: 8989
-            Your Password: passwd
-            Your Local Port: 1080
-            Your Encryption Method:aes-256-cfb
+        * Congratulations, shadowsocks-libev install completed!
+        * Your Server IP: xxx.xxx.xxx.xxx
+        * Your Server Port: 8989
+        * Your Password: passwd
+        * Your Local Port: 1080
+        * Your Encryption Method:aes-256-cfb
     - 到这里服务器端就配置完成了，别忘记保留以上信息备查。
 
 + 客户端的使用
