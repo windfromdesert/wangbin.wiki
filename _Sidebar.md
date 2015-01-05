@@ -1,1 +1,0 @@
-[给我留言](http://www.douban.com/group/wang-bin/)
